@@ -1,0 +1,11 @@
+{
+  "client": "Demo",
+  "items": [
+    {
+      "name": "Setup",
+      "quantity": 2,
+      "price": 500
+    }
+  ],
+  "currency": "RUB"
+}
